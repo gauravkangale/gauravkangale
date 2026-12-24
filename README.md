@@ -203,6 +203,8 @@
 
 <div align="center">
 <div><a href="https://cloud.layer5.io/user/4fc1e56e-dcb2-4dde-8218-517335ab880d?tab=badges&badge=certified-meshery-contributor" alt="Certified Meshery Contributor" ><img width="175px" height="252px" src="https://badges.layer5.io/assets/badges/certified-meshery-contributor/certified-meshery-contributor.png" alt="Certified Meshery Contributor" /></a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup><a href="https://badges.layer5.io">Get your own badge</a></sup></div>
+
+<p><strong>PRScout · OpenSSF project badge</strong><br/><a href="https://www.bestpractices.dev/projects/18687"><img src="https://www.bestpractices.dev/projects/18687/badge" alt="PRScout OpenSSF Best Practices Passing" /></a></p>
 </div>
 
 <br/>
