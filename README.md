@@ -201,18 +201,13 @@
   </span>
 </p>
 
-<div align="center">
-<table align="center">
-  <tr>
-    <td align="center" width="280"><a href="https://cloud.layer5.io/user/4fc1e56e-dcb2-4dde-8218-517335ab880d?tab=badges&badge=certified-meshery-contributor"><img width="175" height="252" src="https://badges.layer5.io/assets/badges/certified-meshery-contributor/certified-meshery-contributor.png" alt="Certified Meshery Contributor" /></a></td>
-    <td align="center" width="280"><a href="https://www.bestpractices.dev/projects/18687"><img width="252" height="252" src="https://www.bestpractices.dev/assets/openssf_bestpracticesbadge-a908f4124737f3d6b2c5abc82756bd2a435cff474b45615ce469746c31a4288c.svg" alt="OpenSSF Best Practices program shield" /></a></td>
-  </tr>
-  <tr>
-    <td align="center"><strong>Certified Meshery Contributor</strong><br/><sup><a href="https://badges.layer5.io">Get your own badge</a></sup></td>
-    <td align="center"><strong>PRScout · OpenSSF project badge</strong><br/><a href="https://www.bestpractices.dev/projects/18687"><img src="https://www.bestpractices.dev/projects/18687/badge" alt="PRScout OpenSSF Best Practices Passing" /></a></td>
-  </tr>
-</table>
-</div>
+<p align="center">
+  <a href="https://cloud.layer5.io/user/4fc1e56e-dcb2-4dde-8218-517335ab880d?tab=badges&badge=certified-meshery-contributor"><img width="175" height="252" src="https://badges.layer5.io/assets/badges/certified-meshery-contributor/certified-meshery-contributor.png" alt="Certified Meshery Contributor" /></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.bestpractices.dev/projects/18687"><img width="198" height="198" src="https://www.bestpractices.dev/assets/openssf_bestpracticesbadge-a908f4124737f3d6b2c5abc82756bd2a435cff474b45615ce469746c31a4288c.svg" alt="OpenSSF Best Practices program shield" /></a>
+</p>
+<p align="center"><sub><a href="https://cloud.layer5.io/user/4fc1e56e-dcb2-4dde-8218-517335ab880d?tab=badges&badge=certified-meshery-contributor">Certified Meshery Contributor</a> &nbsp;·&nbsp; <a href="https://www.bestpractices.dev/projects/18687">PRScout · OpenSSF project badge</a></sub></p>
+<p align="center"><a href="https://www.bestpractices.dev/projects/18687"><img src="https://www.bestpractices.dev/projects/18687/badge" alt="PRScout OpenSSF Best Practices Passing" /></a></p>
 
 <br/>
 <br/>
