@@ -202,7 +202,7 @@
 </p>
 
 <p align="center">
-  <a href="https://cloud.layer5.io/user/4fc1e56e-dcb2-4dde-8218-517335ab880d?tab=badges&badge=certified-meshery-contributor"><img width="145" height="209" src="https://badges.layer5.io/assets/badges/certified-meshery-contributor/certified-meshery-contributor.png" alt="Certified Meshery Contributor" /></a>
+  <a href="https://cloud.layer5.io/user/4fc1e56e-dcb2-4dde-8218-517335ab880d?tab=badges&badge=certified-meshery-contributor"><img width="145" height="209" src="assets/meshery-badge-white.svg" alt="Certified Meshery Contributor" /></a>
 </p>
 <p align="center">
   <b>Certified Meshery Contributor</b><br/>
@@ -212,7 +212,7 @@
 <br/>
 
 <p align="center">
-  <a href="https://www.bestpractices.dev/projects/18687"><img width="174" height="174" src="https://www.bestpractices.dev/assets/openssf_bestpracticesbadge-a908f4124737f3d6b2c5abc82756bd2a435cff474b45615ce469746c31a4288c.svg" alt="OpenSSF Best Practices program shield" /></a>
+  <a href="https://www.bestpractices.dev/projects/18687"><img width="174" height="174" src="assets/openssf-badge-white.svg" alt="OpenSSF Best Practices program shield" /></a>
 </p>
 <p align="center">
   <b>PRScout</b><br/>
