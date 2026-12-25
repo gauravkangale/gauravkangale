@@ -175,7 +175,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/engineering-desktop-horizontal.svg" width="90%" alt="Engineering desktop: measured outcomes from AI-assisted projects Faultline, PRScout and FolioFind; search architecture and nine earned Credly badges." />
+  <img src="./assets/engineering-desktop-floating-wide.svg" width="90%" alt="Engineering desktop: measured outcomes from AI-assisted projects Faultline, PRScout and FolioFind; search architecture and nine earned Credly badges." />
 </p>
 
 <br/>
