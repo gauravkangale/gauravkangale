@@ -13,6 +13,10 @@
   <a href="https://portfolio-grvua.web.app/"><img width="34px" alt="Portfolio" src="https://img.icons8.com/?size=100&id=JzrxXcjzbNYS&format=png&color=800020"/></a>
 </p>
 
+<p align="center">
+  <a href="https://grvua.me/cv.pdf">Résumé (PDF)</a>
+</p>
+
 <p>
   
 ʏᴀʜᴇʟʟᴏᴡ! ɪᴛ'ꜱ ᴀ ᴘʟᴇᴀꜱᴜʀᴇ ᴛᴏ ᴍᴇᴇᴛ ʏᴏᴜ. <b style="color: #800020;">ɪ'ᴍ ɢᴀᴜʀᴀᴠ</b>, ᴀ ꜱᴏꜰᴛᴡᴀʀᴇ ᴅᴇᴠᴇʟᴏᴘᴇʀ ʟᴇᴠᴇʀᴀɢɪɴɢ ᴄ++, ᴘʏᴛʜᴏɴ, ꜱᴡɪꜰᴛ, ꜱQʟ, ʀ, ʀᴜꜱᴛ, ʀᴇᴀᴄᴛ ᴀɴᴅ ʀᴇᴀᴄᴛ ɴᴀᴛɪᴠᴇ ᴛᴏ ᴇɴɢɪɴᴇᴇʀ ʜɪɢʜ-ɪɴᴛᴇɢʀɪᴛʏ ᴏᴘᴇʀᴀᴛɪɴɢ ꜱʏꜱᴛᴇᴍꜱ.
