@@ -13,9 +13,9 @@
   <a href="https://portfolio-grvua.web.app/"><img width="34px" alt="Portfolio" src="https://img.icons8.com/?size=100&id=JzrxXcjzbNYS&format=png&color=800020"/></a>
 </p>
 
-<p align="center">
-  <a href="https://grvua.me/cv.pdf">Résumé (PDF)</a>
-</p>
+<h3 align="center">
+  <a href="https://grvua.me/cv.pdf">Resume</a>
+</h3>
 
 <p>
   
