@@ -129,22 +129,6 @@
   <sub>Meshery · <a href="https://cloud.layer5.io/user/4fc1e56e-dcb2-4dde-8218-517335ab880d?tab=badges&badge=certified-meshery-contributor">Verify credential</a></sub>
 </p>
 
-<br/>
-
-<p align="center">
-  <a href="https://www.bestpractices.dev/projects/18687"><img width="174" height="174" src="assets/openssf-badge-white.svg" alt="OpenSSF Best Practices program shield" /></a>
-  <img width="80" height="1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" />
-  <a href="https://www.bestpractices.dev/en/projects/18673/passing"><img width="174" height="174" src="assets/openssf-badge-white.svg" alt="OpenSSF Best Practices program shield" /></a><br/>
-  <b>PRScout</b>
-  <img width="140" height="1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" />
-  <b>Shelf</b><br/>
-  <sub>OpenSSF Best Practices · <a href="https://www.bestpractices.dev/projects/18687">Verify project badge</a></sub>
-  <img width="60" height="1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" />
-  <sub>OpenSSF Best Practices · <a href="https://www.bestpractices.dev/en/projects/18673/passing">Verify project badge</a></sub><br/><br/>
-  <a href="https://www.bestpractices.dev/projects/18687"><img src="https://www.bestpractices.dev/projects/18687/badge" alt="PRScout OpenSSF Best Practices Passing" /></a>
-  <img width="80" height="1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" />
-  <a href="https://www.bestpractices.dev/projects/18673"><img src="https://www.bestpractices.dev/projects/18673/badge"></a>
-</p>
 
 <br/>
 <br/>
