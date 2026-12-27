@@ -173,14 +173,14 @@
 </p>
 <td width="33%">
 <a href="https://github.com/gauravkangale/qlin" target="_blank">
-  <img src="https://grvua.me/project/qlin.png" width="100%" alt="Qlin — native iOS messaging app">
+  <img src="./assets/portfolio-covers/qlin.png" width="100%" alt="Qlin — native iOS messaging app">
 </a>
 <br><b style="color: #800020;">Qʟɪɴ</b>
 </td>
 
 <td width="33%">
 <a href="https://github.com/gauravkangale/ract-app" target="_blank">
-  <img src="https://grvua.me/project/destinofy.png" width="100%" alt="Ract — travel safety app">
+  <img src="./assets/portfolio-covers/destinofy.png" width="100%" alt="Ract — travel safety app">
 </a>
 <br><b style="color: #800020;">ʀᴀᴄᴛ</b>
 </td>
@@ -198,21 +198,21 @@
 </p>
 <td width="33%">
 <a href="https://grvua.me/" target="_blank">
-<img src="https://grvua.me/project/portfolio.png" width="100%" alt="Portfolio Web">
+<img src="./assets/portfolio-covers/portfolio.png" width="100%" alt="Portfolio Web">
 </a>
 <br><b style="color: #800020;">ᴘᴏʀᴛꜰᴏʟɪᴏ</b>
 </td>
 
 <td width="33%">
 <a href="https://shelf-books.web.app/#home" target="_blank">
-<img src="https://grvua.me/project/shelf.png" width="100%" alt="Shelf — smart browser homepage">
+<img src="./assets/portfolio-covers/shelf.png" width="100%" alt="Shelf — smart browser homepage">
 </a>
 <br><b style="color: #800020;">ꜱʜᴇʟꜰ-ʙᴏᴏᴋꜱ</b>
 </td>
 
 <td width="33%">
 <a href="https://panegrid.onrender.com/" target="_blank">
-<img src="https://grvua.me/project/panegrid-cover.png" width="100%" alt="PaneGrid — multi-pane web workspace">
+<img src="./assets/portfolio-covers/panegrid-cover.png" width="100%" alt="PaneGrid — multi-pane web workspace">
 </a>
 <br><b style="color: #800020;">ᴘᴀɴᴇɢʀɪᴅ</b>
 </td>
