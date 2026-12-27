@@ -210,7 +210,12 @@
 <br><b style="color: #800020;">ꜱʜᴇʟꜰ-ʙᴏᴏᴋꜱ</b>
 </td>
 
-<td width="33%"></td>
+<td width="33%">
+<a href="https://panegrid.onrender.com/" target="_blank">
+<img src="./assets/panegrid.png" width="100%" alt="PaneGrid multi-pane workspace" style="border-radius: 24px;">
+</a>
+<br><b style="color: #800020;">ᴘᴀɴᴇɢʀɪᴅ</b>
+</td>
 </tr>
 </table>
 
