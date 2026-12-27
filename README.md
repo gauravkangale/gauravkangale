@@ -129,6 +129,14 @@
   <sub>Meshery · <a href="https://cloud.layer5.io/user/4fc1e56e-dcb2-4dde-8218-517335ab880d?tab=badges&badge=certified-meshery-contributor">Verify credential</a></sub>
 </p>
 
+<p align="center">
+  <img width="145" src="https://images.credly.com/size/680x680/images/cc8d77e0-0fb9-4c29-b326-2cb9776bfd4c/blob" alt="AMD ROCm Certified Associate" />
+</p>
+<p align="center">
+  <b>AMD ROCm Certified Associate</b><br/>
+  <sub>AMD · Issued December 2026</sub>
+</p>
+
 
 <br/>
 <br/>
