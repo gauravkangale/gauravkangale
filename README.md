@@ -129,15 +129,6 @@
   <sub>Meshery · <a href="https://cloud.layer5.io/user/4fc1e56e-dcb2-4dde-8218-517335ab880d?tab=badges&badge=certified-meshery-contributor">Verify credential</a></sub>
 </p>
 
-<p align="center">
-  <a href="https://www.credly.com/badges/3799efda-a2a8-4ee6-8cbc-b24874b262a0/linked_in_profile"><img width="145" src="https://images.credly.com/size/680x680/images/cc8d77e0-0fb9-4c29-b326-2cb9776bfd4c/blob" alt="AMD ROCm Certified Associate" /></a>
-</p>
-<p align="center">
-  <b>AMD ROCm Certified Associate</b><br/>
-  <sub>AMD · <a href="https://www.credly.com/badges/3799efda-a2a8-4ee6-8cbc-b24874b262a0/linked_in_profile">Verify credential</a></sub>
-</p>
-
-
 <br/>
 <br/>
 
