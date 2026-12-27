@@ -161,16 +161,6 @@
   <br>
 </div>
 
-<p align="center">
-  <span style="font-size:20px; color:#800020;">
-    ━⋅•⋅⊰∙ʚ˚̣̣̣͙ɞ・ᴇɴɢɪɴᴇᴇʀɪɴɢ ᴅᴇꜱᴋᴛᴏᴘ・ ʚ˚̣̣̣͙ɞ∙⊱⋅•⋅━
-  </span>
-</p>
-
-<p align="center">
-  <img src="./assets/engineering-desktop-floating-wide.svg" width="100%" alt="Engineering desktop: measured outcomes from AI-assisted projects Faultline, PRScout and FolioFind; search architecture and nine earned Credly badges." />
-</p>
-
 <br/>
 
 <table>
