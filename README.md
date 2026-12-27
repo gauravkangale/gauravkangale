@@ -10,7 +10,7 @@
   <a href="https://linkedin.com/in/gauravkangale"><img width="34px" alt="LinkedIn" src="https://img.icons8.com/fluency-systems-regular/48/800020/linkedin.png"/></a>
   <a href="https://github.com/gauravkangale"><img width="34px" alt="GitHub" src="https://img.icons8.com/fluency-systems-regular/48/800020/github.png"/></a>
   <a href="mailto:writtenby.grvua@gmail.com"><img width="34px" alt="Email" src="https://img.icons8.com/?size=100&id=bxb0wUTtzvtu&format=png&color=800020"/></a>
-  <a href="https://portfolio-grvua.web.app/"><img width="34px" alt="Portfolio" src="https://img.icons8.com/?size=100&id=JzrxXcjzbNYS&format=png&color=800020"/></a>
+  <a href="https://grvua.me/"><img width="34px" alt="Portfolio" src="https://img.icons8.com/?size=100&id=JzrxXcjzbNYS&format=png&color=800020"/></a>
 </p>
 
 <h3 align="center">
@@ -198,7 +198,7 @@
   </span>
 </p>
 <td width="33%">
-<a href="https://portfolio-grvua.web.app/" target="_blank">
+<a href="https://grvua.me/" target="_blank">
 <img src="./assets/portfolio.jpeg" width="100%" style="border-radius: 24px;">
 </a>
 <br><b style="color: #800020;">ᴘᴏʀᴛꜰᴏʟɪᴏ</b>
