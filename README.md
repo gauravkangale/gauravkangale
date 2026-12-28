@@ -264,3 +264,6 @@
     ≿━━━━༺❀༻━━━━≾
   </span>
 </p>
+
+
+Apache Doris Community Badge
