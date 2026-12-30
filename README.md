@@ -211,7 +211,7 @@
 </td>
 
 <td width="33%">
-<a href="https://panegrid.onrender.com/" target="_blank">
+<a href="https://pg.grvua.me/" target="_blank">
 <img src="./assets/portfolio-covers/panegrid-cover.png" width="100%" alt="PaneGrid — multi-pane web workspace">
 </a>
 <br><b style="color: #800020;">ᴘᴀɴᴇɢʀɪᴅ</b>
