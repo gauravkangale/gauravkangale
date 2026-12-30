@@ -204,7 +204,7 @@
 </td>
 
 <td width="33%">
-<a href="https://shelf-books.web.app/#home" target="_blank">
+<a href="https://shelf.grvua.me/" target="_blank">
 <img src="./assets/portfolio-covers/shelf.png" width="100%" alt="Shelf — smart browser homepage">
 </a>
 <br><b style="color: #800020;">ꜱʜᴇʟꜰ-ʙᴏᴏᴋꜱ</b>
